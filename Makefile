@@ -14,9 +14,13 @@ ps:
 
 clean:
 	$(COMPOSE) down -v
+	sudo rm -rf /home/rajarada/data/mariadb
+	sudo rm -rf /home/rajarada/data/wordpress
 
 re:
 	$(COMPOSE) down -v
+	sudo rm -rf /home/rajarada/data/mariadb
+	sudo rm -rf /home/rajarada/data/wordpress
 	$(COMPOSE) up -d --build
 
 .PHONY: all up down ps clean re
