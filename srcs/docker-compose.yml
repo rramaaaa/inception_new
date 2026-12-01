@@ -4,6 +4,9 @@ services:
     build:
       context: ./requirements/mariadb
     restart: on-failure
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
     secrets:
       - db_password
       - db_root_password
@@ -17,6 +20,9 @@ services:
     build:
       context: ./requirements/wordpress
     restart: on-failure
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
     secrets:
       - db_password
     volumes:
@@ -31,6 +37,8 @@ services:
     build:
       context: ./requirements/nginx
     restart: on-failure
+    env_file:
+      - .env
     volumes:
       - /home/rajarada/data/wordpress:/var/www/html:ro
     depends_on:

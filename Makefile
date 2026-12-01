@@ -1,4 +1,4 @@
-COMPOSE = docker compose srcs/docker-compose.yml
+COMPOSE = docker compose -f srcs/docker-compose.yml
 
 all:
 	$(COMPOSE) up -d --build
