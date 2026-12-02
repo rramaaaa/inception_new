@@ -3,6 +3,7 @@ services:
     container_name: mariadb
     build:
       context: ./requirements/mariadb
+    image: mariadb
     restart: on-failure
     environment:
       MYSQL_DATABASE: ${MYSQL_DATABASE}
@@ -19,6 +20,7 @@ services:
     container_name: wordpress
     build:
       context: ./requirements/wordpress
+    image: wordpress
     restart: on-failure
     environment:
       MYSQL_DATABASE: ${MYSQL_DATABASE}
@@ -36,6 +38,7 @@ services:
     container_name: nginx
     build:
       context: ./requirements/nginx
+    image: nginx
     restart: on-failure
     env_file:
       - .env
