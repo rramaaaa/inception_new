@@ -1,10 +1,10 @@
 # Developer Documentation
 
-## 1. Introduction
+## Introduction
 
 This document explains how I organized and configured my Inception project. It also contains some useful commands for building, running, and checking the containers.
 
-## 2. Project Structure
+## Project Structure
 
 ```text
 inception_new/
@@ -41,7 +41,7 @@ inception_new/
 
 Each service has its own folder. Inside each folder, I have a Dockerfile, configuration files, and a setup script.
 
-## 3. Technologies Used
+## Technologies Used
 
 These are the main technologies I used:
 
@@ -54,7 +54,7 @@ These are the main technologies I used:
 - MariaDB
 - OpenSSL
 
-## 4. Environment Variables and Secrets
+## Environment Variables and Secrets
 
 The environment variables are stored in:
 
@@ -90,7 +90,7 @@ Inside the containers, they are available under:
 
 These files should not be pushed to GitHub.
 
-## 5. Docker Compose
+## Docker Compose
 
 The Docker Compose file is located at:
 
@@ -129,7 +129,7 @@ NGINX is the web server that receives requests from the browser.
 - It sends PHP requests to WordPress on port `9000`.
 - It mounts the WordPress volume as read-only.
 
-## 6. Network
+## Network
 
 I created a Docker bridge network called `inception`.
 
@@ -151,7 +151,7 @@ ports:
 
 The MariaDB and PHP-FPM ports are only used inside the Docker network.
 
-## 7. Volumes
+## Volumes
 
 I created two named volumes:
 
@@ -169,7 +169,7 @@ The WordPress container can read and write to its volume, while NGINX uses the s
 
 This is important because NGINX only needs to read the website files.
 
-## 8. Building and Running
+## Building and Running
 
 I added some commands to the Makefile to make it easier to manage the project.
 
@@ -211,7 +211,7 @@ make re
 
 **Note:** The `clean` and `re` commands remove the data directories, so they should only be used when I want to reset the project.
 
-## 9. Useful Commands
+## Useful Commands
 
 Check running containers:
 
@@ -271,7 +271,7 @@ docker exec -it wordpress bash
 docker exec -it nginx bash
 ```
 
-## 10. Troubleshooting
+## Troubleshooting
 
 ### WordPress cannot connect to MariaDB
 

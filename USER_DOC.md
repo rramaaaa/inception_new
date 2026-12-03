@@ -1,6 +1,6 @@
 # User Documentation
 
-## 1. Introduction
+## Introduction
 
 This document explains how to run and use my Inception project.
 
@@ -10,7 +10,7 @@ The project contains three services:
 - WordPress
 - MariaDB
 
-## 2. Starting the Project
+## Starting the Project
 
 Open the terminal in the project directory and run:
 
@@ -32,7 +32,7 @@ You can also use:
 docker ps
 ```
 
-## 3. Opening the Website
+## Opening the Website
 
 Open your browser and visit:
 
@@ -46,7 +46,7 @@ You may see a security warning in the browser because I use a self-signed certif
 
 Make sure that the domain points to the correct IP address of the machine running the containers.
 
-## 4. WordPress Admin Page
+## WordPress Admin Page
 
 To open the WordPress admin page, visit:
 
@@ -58,7 +58,7 @@ Log in using the WordPress administrator account that was created during the set
 
 The WordPress account is different from the MariaDB database user.
 
-## 5. Stopping the Project
+## Stopping the Project
 
 To stop the containers, run:
 
@@ -68,7 +68,7 @@ make down
 
 This stops and removes the containers, but it does not delete the data stored in the host directories.
 
-## 6. Checking the Services
+## Checking the Services
 
 To see the running containers:
 
@@ -108,7 +108,7 @@ make re
 
 **Important:** Be careful when using `make clean` or `make re`. In my Makefile, these commands delete the MariaDB and WordPress data directories. This means the saved database and website data will be lost.
 
-## 8. Where Is the Data Stored?
+## Where Is the Data Stored?
 
 The project stores its data in these directories:
 
