@@ -12,7 +12,7 @@ services:
       - db_password
       - db_root_password
     volumes:
-      - mariadb_vol:/var/lib/mysql
+      - mariadb:/var/lib/mysql
     networks:
       - inception
 
@@ -28,7 +28,7 @@ services:
     secrets:
       - db_password
     volumes:
-      - wordpress_vol:/var/www/html
+      - wordpress:/var/www/html
     depends_on:
       - mariadb
     networks:
@@ -43,7 +43,7 @@ services:
     env_file:
       - .env
     volumes:
-      - wordpress_vol:/var/www/html:ro
+      - wordpress:/var/www/html:ro
     depends_on:
       - wordpress
     ports:
@@ -52,14 +52,14 @@ services:
       - inception
 
 volumes:
-  mariadb_vol:
+  mariadb:
     driver: local
     driver_opts:
       type: none
       o: bind
       device: /home/rajarada/data/mariadb
 
-  wordpress_vol:
+  wordpress:
     driver: local
     driver_opts:
       type: none

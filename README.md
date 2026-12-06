@@ -131,6 +131,7 @@ These are some of the resources I used while working on the project:
 - https://mariadb.org/documentation/
 - https://youtu.be/W7X6u2BGVRY?si=di5XbufSDSzQQ4Ul
 - https://purple-page-995.notion.site/A-simple-Documentation-for-inception-dd60c488201741b09f1ed64157245bdf
+- https://youtu.be/67Kfsmy_frM?si=VOzMC1VTebfMcjG8
 
 ## Some Things I Learned
 
