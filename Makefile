@@ -1,6 +1,9 @@
 COMPOSE = docker compose -f srcs/docker-compose.yml
 
 all:
+	sudo mkdir -p /home/rajarada/data/mariadb
+	sudo mkdir -p /home/rajarada/data/wordpress
+
 	$(COMPOSE) up -d --build
 
 up:

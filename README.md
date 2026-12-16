@@ -2,7 +2,7 @@
 
 # Inception
 
-## About the Project
+## Description
 
 Inception is a project where I learned how to use Docker and Docker Compose to create and manage different services.
 
@@ -16,7 +16,7 @@ Each service runs in its own Docker container, and each one has its own Dockerfi
 
 I used Debian as the base image for the services. The containers communicate with each other using a Docker bridge network.
 
-## Project Structure
+## Structure
 
 ```text
 inception_new/
@@ -63,7 +63,7 @@ secrets/
 
 The first file contains the database user's password, and the second one contains the MariaDB root password.
 
-### Build and Start
+### Instructions
 
 From the project directory, run:
 
